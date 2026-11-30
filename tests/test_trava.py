@@ -54,7 +54,8 @@ def test_aviso_nao_tem_nome_de_aluno():
 
 def test_sombra_registra_bloqueio_no_status(tmp_path):
     import shutil
-    for n in ("dados.json", "promo.json", "meses_fixos.json"):
+    shutil.copy(os.path.join(ROOT, "tests", "fixtures", "dados_2026-11-15.json"), tmp_path / "dados.json")
+    for n in ("promo.json", "meses_fixos.json"):
         shutil.copy(os.path.join(ROOT, n), tmp_path / n)
     sys.path.insert(0, os.path.join(ROOT, "tests"))
     import test_sombra as ts
@@ -66,7 +67,8 @@ def test_sombra_registra_bloqueio_no_status(tmp_path):
 
 def test_planilha_real_de_15_11_nao_trava(tmp_path):
     import shutil
-    for n in ("dados.json", "promo.json", "meses_fixos.json"):
+    shutil.copy(os.path.join(ROOT, "tests", "fixtures", "dados_2026-11-15.json"), tmp_path / "dados.json")
+    for n in ("promo.json", "meses_fixos.json"):
         shutil.copy(os.path.join(ROOT, n), tmp_path / n)
     sys.path.insert(0, os.path.join(ROOT, "tests"))
     import test_sombra as ts

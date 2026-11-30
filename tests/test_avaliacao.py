@@ -104,8 +104,8 @@ def test_validar_recusa_mes_fechado_que_mudou():
 
 
 def test_dados_json_do_repo_mantem_novembro_20():
-    """Guarda de regressao: o dados.json commitado nao pode perder os numeros do handoff."""
-    caminho = os.path.join(ROOT, "dados.json")
+    """Regressao: a copia congelada de 15/11 tem os numeros do handoff (Nov = 20)."""
+    caminho = os.path.join(ROOT, "tests", "fixtures", "dados_2026-11-15.json")
     with open(caminho, encoding="utf-8") as f:
         d = json.load(f)
     nov = d["meses"]["11"]

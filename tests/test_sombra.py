@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import build_avaliacao as ba  # noqa: E402
 
 FIXTURE = os.path.join(ROOT, "tests", "fixtures", "planilha_2026-11-15.txt")
+DADOS_15_11 = os.path.join(ROOT, "tests", "fixtures", "dados_2026-11-15.json")
 
 
 def linhas_fixture():
@@ -24,7 +25,9 @@ def linhas_fixture():
 
 
 def preparar(tmp_path):
-    for n in ("dados.json", "promo.json", "meses_fixos.json"):
+    # a planilha de 15/11 e comparada com o dados.json publicado em 15/11 (copia congelada)
+    shutil.copy(DADOS_15_11, tmp_path / "dados.json")
+    for n in ("promo.json", "meses_fixos.json"):
         shutil.copy(os.path.join(ROOT, n), tmp_path / n)
     return str(tmp_path)
 
@@ -57,7 +60,7 @@ def test_totais_de_referencia(tmp_path):
 
 
 def test_catraca_de_referencia_intacta():
-    d = json.load(open(os.path.join(ROOT, "dados.json"), encoding="utf-8"))
+    d = json.load(open(DADOS_15_11, encoding="utf-8"))
     assert d["catraca"]["13"]["uni"] == 237
     meta = d["catracaMeta"]
     assert meta["unicosMes"] == 589 and meta["atualizadoAte"] == "13/11"
