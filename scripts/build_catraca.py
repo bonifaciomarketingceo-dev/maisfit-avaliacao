@@ -130,7 +130,9 @@ def named_rows(name, data):
 # ---------- recalcular "alunos sumindo" (membros) ----------
 # Baldes medidos a partir do ultimo dia com dado (ref):
 #   verde  = veio ha <=6 dias | amarelo = 7 a 9 dias | vermelho = 10+ dias
-def compute_sumido(reports, prev_last_seen=None):
+# REGRA 30/11 (Guilherme): os baldes contam SO quem veio no MES do painel (mesma base do
+# cartao "Pessoas unicas no mes"/unicosMes). Assim verde+amarelo+vermelho == unicosMes.
+def compute_sumido(reports, prev_last_seen=None, mes_ref=None):
     # PRIVACIDADE: o repo e PUBLICO -> a memoria NAO guarda nome.
     # A chave de cada aluno e um hash do nome normalizado (sem PII).
     people = {}   # hash -> {"last":date, "nonmember":bool}
@@ -165,6 +167,8 @@ def compute_sumido(reports, prev_last_seen=None):
     g=y=r=0
     for p in people.values():
         if p["nonmember"]: continue
+        if mes_ref and (p["last"].year, p["last"].month) != tuple(mes_ref):
+            continue   # nao veio no mes do painel -> fora da conta (regra 30/11)
         da = (ref - p["last"]).days
         if da <= 6: g+=1
         elif da <= 9: y+=1
@@ -304,7 +308,7 @@ def build_catraca(reports, prev_last_seen=None, prev_cat=None):   # reports: lis
     last_seen = None
     # ---- RECALCULO AUTOMATICO dos "alunos sumindo" (nomes + ultima visita) ----
     try:
-        sm, ls, ref = compute_sumido(reports, prev_last_seen)
+        sm, ls, ref = compute_sumido(reports, prev_last_seen, (ANO, MES))
         if sm is not None:
             meta["sumindo"] = sm
             meta["sumindoStatus"] = "oficial"

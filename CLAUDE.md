@@ -15,6 +15,7 @@
 - Nome de aluno NUNCA no repo, painel, dados.json ou aviso. Nomes só no CSV privado do Drive.
 - Catraca: pessoas únicas = total oficial do rodapé. Autorizados ("Aut. Xeu", "Aut. Cros") CONTAM. Fora: "func" e shell/Marcelo Xeu.
 - Virada de mês automática; mês fechado não muda.
+- Catraca, regra 30/11 (Guilherme): os 3 baldes (Em dia ≤6 | Sumindo 7–9 | Sumiram 10+) contam SÓ quem veio no mês do painel, mesma base de "Pessoas únicas no mês". Em dia + Sumindo + Sumiram = unicosMes. No começo do mês quase ninguém aparece em Sumiram (aceito). A lista privada das recepcionistas continua com corte de 45 dias.
 - Professor com zero avaliações no mês NÃO aparece na lista do mês (decisão 15/11/2026; só visual, totais e pagamento iguais). Aplicado pelo gerador.
 - Fev–Jun ficam congelados em `meses_fixos.json` (a planilha não tem professores/gênero desses meses).
 - Gerador em MODO SOMBRA: grava `dados_sombra.json` e `status.json`, não publica. Ligar à publicação só com aprovação do Guilherme.
@@ -25,7 +26,11 @@
 - Não corrige sozinho. Sem leitura dupla da folha (decisão do Guilherme).
 - Hoje roda só em modo sombra: resultado em `status.json` (`bloqueado`, `avisosTrava`).
 
-## Números de referência (teste de regressão, 15/11/2026)
+## Números de referência (teste de regressão)
+Cópias congeladas em `tests/fixtures/` (dados de 15/11 e memória da catraca de 26/11): os testes de regressão usam essas cópias, não o `dados.json` vivo.
+- Catraca 26/11: baldes antes 517/55/178 (=750); com a regra de 30/11, 517/55/79 = 651 únicos.
+
+### 15/11/2026
 - Avaliação: Out 53, Nov 20 (15 M / 5 H · 11 R / 9 N · Edy 14 / Lucas 6).
 - Catraca: Nov 589 únicas até 13/11; Out 662 até 31/10; sumindo [534, 41, 144].
 
