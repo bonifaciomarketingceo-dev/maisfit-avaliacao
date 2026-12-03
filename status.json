@@ -1,12 +1,15 @@
 {
  "modo": "sombra",
- "geradoEm": "2026-12-02T14:24:14Z",
- "avaliacoesAte": "30/11",
- "catracaAte": "29/11",
+ "geradoEm": "2026-12-03T18:44:58Z",
+ "avaliacoesAte": "02/12",
+ "catracaAte": "30/11",
  "bloqueado": false,
  "avisosTrava": [],
- "igualAoPublicado": true,
- "diferencas": [],
+ "igualAoPublicado": false,
+ "diferencas": [
+  "mes 12 campo det: atual={\"1\": {\"q\": 4, \"mat\": 3, \"novo\": 1, \"M\": 2, \"H\": 2, \"profs\": {\"Edy\": 2, \"Lucas\": 2}}, \"2\": {\"q\": 2, \"mat\": 1, \"novo\": 1, gerador={\"1\": {\"q\": 4, \"mat\": 3, \"novo\": 1, \"H\": 2, \"M\": 2, \"profs\": {\"Lucas\": 2, \"Edy\": 2}}, \"2\": {\"q\": 2, \"mat\": 1, \"novo\": 1,",
+  "promo diferente"
+ ],
  "avisos": [],
  "erro": null
 }
