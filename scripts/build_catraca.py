@@ -150,7 +150,12 @@ def compute_sumido(reports, prev_last_seen=None, mes_ref=None):
                 pass
     for name, data in reports:
         if not is_catraca_report(name): continue
-        for raw, d in named_rows(name, data):
+        try:
+            linhas = named_rows(name, data)
+        except Exception as e:
+            sys.stderr.write("aviso: nomes ignorados (%s): %r\n" % (name, e))
+            continue
+        for raw, d in linhas:
             key = _norm_key(raw)
             if _is_junk(key): continue
             h = hashlib.sha1(key.encode("utf-8")).hexdigest()[:16]
@@ -232,6 +237,8 @@ def build_day_entry(date, oficial, times):
 
 def is_catraca_report(name):
     n = name.lower()
+    if not n.endswith((".xlsx", ".xlsm", ".pdf")):
+        return False                 # so Excel/PDF; outro formato (ex.: .html) nao derruba o robo
     return ("acesso" in n and "catraca" in n) or ("relatorio de acessos" in n)
 
 def fn_day(name):
@@ -287,7 +294,11 @@ def build_catraca(reports, prev_last_seen=None, prev_cat=None):   # reports: lis
     for name, data in reports:
         if not is_catraca_report(name):
             continue
-        oficial, times = parse_report(name, data)
+        try:
+            oficial, times = parse_report(name, data)
+        except Exception as e:
+            sys.stderr.write("aviso: relatorio ignorado (%s): %r\n" % (name, e))
+            continue
         if oficial is None:
             continue
         dts = sorted(set(t.date() for t in times if t.year == ANO))
