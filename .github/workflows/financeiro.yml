@@ -3,9 +3,8 @@ name: Publicar site Fechamento Financeiro
 on:
   workflow_dispatch:
   schedule:
-    - cron: '10 12 * * *'
-    - cron: '40 19 * * *'
-    - cron: '40 23 * * *'
+    # 1x por dia, 17h10 (Brasília), depois da tarefa do fluxo (15h30). O auditor das 17h40 confere e, se precisar, roda de novo pelo botão.
+    - cron: '10 20 * * *'
 
 permissions:
   contents: write
