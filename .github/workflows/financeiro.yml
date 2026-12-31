@@ -1,0 +1,37 @@
+name: Publicar site Fechamento Financeiro
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '10 12 * * *'
+    - cron: '40 19 * * *'
+    - cron: '40 23 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-repo
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install google-api-python-client google-auth openpyxl
+      - name: Ler planilha do fluxo e gerar o site
+        env:
+          GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
+        run: python scripts/fetch_fluxo.py
+      - name: Publicar
+        run: |
+          git config user.name "robo-financeiro"
+          git config user.email "actions@users.noreply.github.com"
+          git add financeiro/index.html financeiro/site-config.json
+          git commit -m "Atualiza site Fechamento Financeiro (automatico)" || { echo "sem mudancas"; exit 0; }
+          git pull --rebase
+          git push
