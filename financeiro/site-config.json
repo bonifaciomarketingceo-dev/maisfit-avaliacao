@@ -1,0 +1,42 @@
+{
+ "rev": "REV04",
+ "lancadoAte": {
+  "2026-12": "30/12/2026"
+ },
+ "custodia": {
+  "2026-12": {
+   "depositado": 2210.0,
+   "lotes": 4,
+   "obs": "Dinheiro anotado nas folhas de dezembro (R$ 3.880,76) menos 4 depósitos em espécie no Sicoob até 16/12 (02/12 R$ 510, 04/12 R$ 450, 09/12 R$ 750, 15/12 R$ 500). O extrato Sicoob de 17/12 em diante foi pedido ao Xeu em 30/12; quando chegar, os depósitos novos entram aqui. Saldo em Espécie a conciliar com o Xeu."
+  }
+ },
+ "consideracoes": {
+  "2026-12": [
+   {
+    "titulo": "Conciliação com os extratos — 01/12 a 16/12 conferido centavo por centavo",
+    "cor": "text-emerald-400",
+    "texto": "Stone, Sicoob e Santander de 01 a 16/12 conferidos dia a dia em 30/12 (o extrato prevalece). Ajustes lançados: débito <strong>+R$ 16,48</strong> (taxa real menor que a lançada); PIX <strong>−R$ 31,72</strong>; recorrências Getnet sem antecipação que caíram no Sicoob e não estavam nas folhas <strong>+R$ 2.635,68</strong>; dedução de possível duplicidade com amarelos de novembro <strong>−R$ 349,52</strong> (a confirmar com o relatório Getnet); 4 PIX no Santander de uma empresa ainda não identificada <strong>+R$ 367,06</strong> (perguntado ao Xeu). Efeito líquido no Recebido de dezembro: <strong>+R$ 952,89</strong>."
+   },
+   {
+    "titulo": "Crédito parcelado — R$ 1.685,09 passaram para janeiro",
+    "cor": "text-sky-400",
+    "texto": "Vendas parceladas (semestral, anual, personal) tinham sido lançadas com o valor de todas as parcelas num mês só, mas a Stone paga uma parcela por mês. Os <strong>R$ 1.685,09</strong> de parcelas futuras saíram de dezembro e estão em <strong>A Receber de janeiro</strong> (não é dinheiro perdido, é data). A partir de 31/12 cada parcela vira uma linha no mês em que cai."
+   },
+   {
+    "titulo": "Diferenças das folhas resolvidas pelo extrato",
+    "cor": "text-emerald-400",
+    "texto": "05/12 — PIX: folha R$ 519,60 x Excel R$ 619,50: o extrato confirmou o Excel (faltava R$ 99,90 na folha). 14/12 — PIX: folha R$ 689,80 x Excel R$ 569,80: o extrato confirmou o Excel (folha com R$ 120 a mais). <strong>Corrigidos em 30/12.</strong>"
+   },
+   {
+    "titulo": "Em aberto (com data do pedido)",
+    "cor": "text-amber-400",
+    "texto": "28/12 — PIX: folha R$ 469,60 x Excel R$ 519,60 (R$ 50). Perguntado à recepção em 30/12; nova pergunta à Chayanny em 31/12 de manhã. · Crédito de R$ 156,53 no Cristal (excedente do pagamento): perguntado ao Xeu se fica como adiantamento. · PIX no Santander do CNPJ 14.338.304/0001-78 (4 vezes, R$ 367,06): perguntar ao Xeu de quem é. · Cristal (vencimento 10/01): notinha de 29/12 R$ 15,00 + título de R$ 118,17 sem notinha (pedida à Nath em 30/12)."
+   },
+   {
+    "titulo": "Até que dia o extrato foi conferido",
+    "cor": "text-rose-400",
+    "texto": "Conferido até <strong>16/12/2026</strong> (último extrato válido enviado pelo Xeu em 16/12). De 17/12 em diante os valores seguem as folhas, com a taxa de referência, e são baixados como recebidos na data prevista. Extratos de 17 a 30/12 pedidos ao Xeu em 30/12. Relatório de recebimentos da Getnet pedido ao Jeber 3 vezes (chegou só o de vendas); Xeu avisado em 30/12."
+   }
+  ]
+ }
+}
