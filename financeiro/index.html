@@ -88,14 +88,15 @@
               <select id="monthSelector" aria-label="Selecionar competência" class="appearance-none bg-[#182234] hover:bg-[#1e293b] text-amber-400 font-extrabold text-xs sm:text-sm border border-amber-500/40 rounded-xl pl-3.5 pr-9 py-1.5 cursor-pointer focus:outline-none focus:ring-2 focus:ring-amber-500 transition">
 <option value="2026-10">📅 Outubro 2026 (Auditado 100%)</option>
                 <option value="2026-11">📅 Novembro 2026 (Fechado · 100% Quitado)</option>
-                <option value="2026-12" selected>📅 Dezembro 2026 (Parcial até 30/12)</option>
+                <option value="2026-12">📅 Dezembro 2026 (Fechado)</option>
+                <option value="2027-01" selected>📅 Janeiro 2027 (Parcial até 31/12)</option>
               </select>
               <span class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-amber-400 text-xs">▼</span>
             </div>
 
             <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-extrabold bg-emerald-500/10 text-emerald-300 border border-emerald-500/25">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-              Fluxo atualizado até 30/12/2026 · REV04
+              Fluxo atualizado até 31/12/2026 · REV04
             </span>
           </div>
 
@@ -192,7 +193,7 @@
       <div class="space-y-1 text-xs text-gray-400">
         <p>Desenvolvido por <strong class="text-white font-extrabold">Bonifácio Soluções Digitais 360</strong></p>
         <p class="text-[11px] text-amber-400/90 font-extrabold">
-          Versão REV04 · Governança Homologada · Atualizado em 31/12/2026
+          Versão REV04 · Governança Homologada · Atualizado em 01/01/2027
         </p>
         <p class="text-[11px] text-gray-500 pt-1">
           &copy; 2026 · Todos os direitos reservados · Bonifácio Soluções Digitais 360
@@ -599,13 +600,13 @@
       },
 
             '2026-12': {
-        "label": "Dezembro 2026 (Parcial até 30/12)",
+        "label": "Dezembro 2026 (Fechado)",
         "shortMonth": "DEZEMBRO",
         "kpis": [
           {
             "title": "RECEBIDO NO MÊS",
             "value": "R$ 45.641,07",
-            "sub": "Entradas recebidas até 30/12/2026",
+            "sub": "Entradas recebidas no mês",
             "color": "text-emerald-400",
             "subColor": "text-gray-400",
             "highlight": false
@@ -652,7 +653,7 @@
           }
         ],
         "faturamento": {
-          "subtitle": "Dezembro 2026 (Parcial até 30/12): Recebido R$ 45.641,07 | Pago R$ 32.094,79 | A Pagar R$ 0,00 | Saldo R$ 13.546,28",
+          "subtitle": "Dezembro 2026 (Fechado): Recebido R$ 45.641,07 | Pago R$ 32.094,79 | A Pagar R$ 0,00 | Saldo R$ 13.546,28",
           "totalTitle": "Total Recebido — Dezembro 2026",
           "totalSub": "Pix, Dinheiro, Débito, Crédito e Recorrências que entraram no caixa no mês",
           "totalVal": 45641.07,
@@ -708,21 +709,21 @@
               "desc": "Liquidações de crédito e repasses Getnet do mês",
               "valor": 21197.86,
               "pct": "46,44%",
-              "badge": "ATÉ 30/12"
+              "badge": "FECHADO"
             },
             {
               "banco": "Pix Direto",
               "desc": "Recebimentos via Pix confirmados no mês",
               "valor": 15914.27,
               "pct": "34,87%",
-              "badge": "ATÉ 30/12"
+              "badge": "FECHADO"
             },
             {
               "banco": "Cartão de Débito",
               "desc": "Recebimentos em débito no mês",
               "valor": 4648.18,
               "pct": "10,18%",
-              "badge": "ATÉ 30/12"
+              "badge": "FECHADO"
             },
             {
               "banco": "Dinheiro em Espécie (Folhas / Sicoob)",
@@ -1086,7 +1087,7 @@
         },
         "consideracoes": [
           {
-            "titulo": "1. Posição de Dezembro (lançamentos até 30/12/2026)",
+            "titulo": "1. Posição de Dezembro (Fechado)",
             "corTitulo": "text-amber-400",
             "texto": "Recebido <strong>R$ 45.641,07</strong> · A Receber no mês <strong>R$ 1.715,08</strong> · Pago <strong>R$ 32.094,79</strong> · A Pagar <strong>R$ 0,00</strong> · Saldo do mês <strong>R$ 13.546,28</strong> · A Receber Futuro (Janeiro) <strong>R$ 38.493,09</strong>. Números lidos direto do cabeçalho da aba DEZEMBRO da planilha oficial."
           },
@@ -4017,6 +4018,836 @@
             }
           ]
         }
+      },
+
+      '2027-01': {
+        "label": "Janeiro 2027 (Parcial até 31/12)",
+        "shortMonth": "JANEIRO",
+        "kpis": [
+          {
+            "title": "RECEBIDO NO MÊS",
+            "value": "R$ 0,00",
+            "sub": "Entradas recebidas até 31/12/2026",
+            "color": "text-emerald-400",
+            "subColor": "text-gray-400",
+            "highlight": false
+          },
+          {
+            "title": "A RECEBER (JAN)",
+            "value": "R$ 38.493,09",
+            "sub": "Recebíveis com data prevista ainda neste mês",
+            "color": "text-sky-400",
+            "subColor": "text-gray-400",
+            "highlight": false
+          },
+          {
+            "title": "PAGO NO MÊS",
+            "value": "R$ 0,00",
+            "sub": "Desembolsos efetivos com comprovante (regime de caixa)",
+            "color": "text-rose-400",
+            "subColor": "text-gray-400",
+            "highlight": false
+          },
+          {
+            "title": "A PAGAR",
+            "value": "R$ 7.470,55",
+            "sub": "Nenhuma conta vencida em aberto",
+            "color": "text-amber-400",
+            "subColor": "text-amber-300",
+            "highlight": "amber"
+          },
+          {
+            "title": "SALDO DO MÊS",
+            "value": "R$ 0,00",
+            "sub": "Recebido (R$ 0,00) − Pago (R$ 0,00)",
+            "color": "text-emerald-400",
+            "subColor": "text-gray-400",
+            "highlight": "emerald"
+          },
+          {
+            "title": "A RECEBER FUTURO",
+            "value": "R$ 0,00",
+            "sub": "Carteira a receber a partir de Fevereiro (crédito D+30 e parcelas)",
+            "color": "text-sky-400",
+            "subColor": "text-gray-400",
+            "highlight": false
+          }
+        ],
+        "faturamento": {
+          "subtitle": "Janeiro 2027 (Parcial até 31/12): Recebido R$ 0,00 | Pago R$ 0,00 | A Pagar R$ 7.470,55 | Saldo R$ 0,00",
+          "totalTitle": "Total Recebido — Janeiro 2027",
+          "totalSub": "Pix, Dinheiro, Débito, Crédito e Recorrências que entraram no caixa no mês",
+          "totalVal": 0,
+          "canais": [],
+          "nota": "Valores líquidos de taxa de cartão, pela data em que o dinheiro entrou. Quando o extrato bancário chega, o valor do extrato prevalece (ajustes de conciliação aparecem na forma de pagamento correspondente)."
+        },
+        "entradas": {
+          "totalRecebido": 0,
+          "contas": []
+        },
+        "despesas": {
+          "subtitle": "Total Pago em Janeiro: R$ 0,00 | A Pagar: R$ 7.470,55 | Em Atraso: R$ 0,00",
+          "total": 7470.55,
+          "pagasNoMes": 0,
+          "aPagarNov": 7470.55,
+          "categorias": [
+            {
+              "nome": "A Pagar em Aberto (aba do mês)",
+              "tipo": "GASTO VARIÁVEL",
+              "tipoCor": "bg-amber-500/15 text-amber-300 border-amber-500/30",
+              "resumo": "Contas do mês ainda sem comprovante de pagamento",
+              "valor": 7470.55,
+              "pct": "100,00%",
+              "cor": "#f59e0b",
+              "legenda": "A Pagar",
+              "itens": [
+                {
+                  "data": "03/01/2027",
+                  "desc": "GUILHERME CORREA — PRESTAÇÃO DE SERV. MARKETING E ADM (parc. 1/2)",
+                  "valor": 750.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "05/01/2027",
+                  "desc": "FLAVIA APARECIDA MARTINS DE SOUZA (MEI) — GESTÃO DE REDES SOCIAIS - REF. JANEIRO/2027",
+                  "valor": 500.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "08/01/2027",
+                  "desc": "PROF. EDSON (EDY) — COMISSÃO AVALIAÇÕES - REF. DEZEMBRO (progressivo)",
+                  "valor": 200.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "08/01/2027",
+                  "desc": "PROF. LUCAS — COMISSÃO AVALIAÇÕES - REF. DEZEMBRO (progressivo)",
+                  "valor": 90.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "08/01/2027",
+                  "desc": "PROF. LUIZ — COMISSÃO AVALIAÇÕES - REF. DEZEMBRO (progressivo)",
+                  "valor": 50.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "10/01/2027",
+                  "desc": "AXNET — INTERNET",
+                  "valor": 127.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "10/01/2027",
+                  "desc": "CONTABILIDADE JUSSILEIDE — FOLHA DE PAGAMENTO / DEPTO PESSOAL (cota Mais Fit)",
+                  "valor": 475.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "10/01/2027",
+                  "desc": "DISK FIT ARTIGOS ESPORTIVOS — BICICLETA EMBREEX 367 MX PRETA PARC 07/10",
+                  "valor": 1099.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "10/01/2027",
+                  "desc": "SUPERM. CRISTAL — NOTINHA 29/12 07:11 (planilha 346931662) — itens não discriminados",
+                  "valor": 15.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "15/01/2027",
+                  "desc": "CONTABILIDADE SYMON — APURAÇÃO E EMISSÃO DE GUIAS",
+                  "valor": 750.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "15/01/2027",
+                  "desc": "KW FITNESS (KW SANTA CATARINA) — Equipamento Kikos — parcela jan (LOCAÇÃO mensal)",
+                  "valor": 786.25,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "17/01/2027",
+                  "desc": "EV COMERCIO DE PRODUTOS ALIMENTICIOS (Alfenas-MG) — PRODUTOS LOJINHA — NF 26286 parc. 1/2",
+                  "valor": 1227.04,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "18/01/2027",
+                  "desc": "GUILHERME CORREA — PRESTAÇÃO DE SERV. MARKETING E ADM (parc. 2/2)",
+                  "valor": 750.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "20/01/2027",
+                  "desc": "NEXT FIT — SISTEMA / CATRACA",
+                  "valor": 279.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "25/01/2027",
+                  "desc": "ALBA — APLICATIVO ACADEMIA",
+                  "valor": 172.0,
+                  "status": "A PAGAR"
+                },
+                {
+                  "data": "28/01/2027",
+                  "desc": "RESENDE E FROTA — CONTROLE DE PRAGAS",
+                  "valor": 200.26,
+                  "status": "A PAGAR"
+                }
+              ]
+            }
+          ],
+          "fixosVsVariaveis": [
+            {
+              "label": "Custos Fixos & Folha",
+              "valor": 0,
+              "cor": "#3b82f6"
+            },
+            {
+              "label": "Despesas Variáveis & Compras",
+              "valor": 0,
+              "cor": "#f59e0b"
+            }
+          ]
+        },
+        "custodia": {
+          "anotadoFolhas": 0,
+          "depositadoSicoob": 0.0,
+          "lotesDeposito": 0,
+          "saldoEspecie": 0.0,
+          "obs": "Dinheiro anotado nas folhas do mês menos depósitos em espécie no extrato Sicoob. Saldo em Espécie a conciliar com o Xeu."
+        },
+        "consideracoes": [
+          {
+            "titulo": "1. Posição de Janeiro (lançamentos até 31/12/2026)",
+            "corTitulo": "text-amber-400",
+            "texto": "Recebido <strong>R$ 0,00</strong> · A Receber no mês <strong>R$ 38.493,09</strong> · Pago <strong>R$ 0,00</strong> · A Pagar <strong>R$ 7.470,55</strong> · Saldo do mês <strong>R$ 0,00</strong> · A Receber Futuro (Fevereiro) <strong>R$ 0,00</strong>. Números lidos direto do cabeçalho da aba JANEIRO da planilha oficial."
+          }
+        ],
+        "diaria": {
+          "recebido": 0.0,
+          "aReceber": 38493.09,
+          "pago": 0.0,
+          "aPagar": 7470.55,
+          "emAtraso": 0.0,
+          "saldoRealizado": 0.0,
+          "qtdLancamentos": 61,
+          "lancamentos": [
+            {
+              "data": "03/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Serviços",
+              "fav": "GUILHERME CORREA",
+              "desc": "PRESTAÇÃO DE SERV. MARKETING E ADM (parc. 1/2)",
+              "pgto": "PIX",
+              "status": "A PAGAR",
+              "valor": 750.0
+            },
+            {
+              "data": "04/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 2101.93
+            },
+            {
+              "data": "04/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 2.92
+            },
+            {
+              "data": "04/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 1323.45
+            },
+            {
+              "data": "04/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 3.21
+            },
+            {
+              "data": "04/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 671.52
+            },
+            {
+              "data": "04/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 29.23
+            },
+            {
+              "data": "04/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 17.54
+            },
+            {
+              "data": "04/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (débito)",
+              "pgto": "DÉBITO",
+              "status": "A RECEBER",
+              "valor": 320.83
+            },
+            {
+              "data": "04/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (débito)",
+              "pgto": "DÉBITO",
+              "status": "A RECEBER",
+              "valor": 14.2
+            },
+            {
+              "data": "04/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Parcelas futuras Stone — vendas parceladas lançadas cheias (conciliação 01–16/12)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 1685.09
+            },
+            {
+              "data": "05/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Serviços",
+              "fav": "FLAVIA APARECIDA MARTINS DE SOUZA (MEI)",
+              "desc": "GESTÃO DE REDES SOCIAIS - REF. JANEIRO/2027",
+              "pgto": "PIX",
+              "status": "A PAGAR",
+              "valor": 500.0
+            },
+            {
+              "data": "06/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 13.63
+            },
+            {
+              "data": "06/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 1072.01
+            },
+            {
+              "data": "07/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 29.23
+            },
+            {
+              "data": "07/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 2629.56
+            },
+            {
+              "data": "07/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Avaliações",
+              "fav": "ALUNOS",
+              "desc": "Avaliações Físicas - Alunos (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 48.71
+            },
+            {
+              "data": "08/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Comissões",
+              "fav": "PROF. EDSON (EDY)",
+              "desc": "COMISSÃO AVALIAÇÕES - REF. DEZEMBRO (progressivo)",
+              "pgto": "PIX",
+              "status": "A PAGAR",
+              "valor": 200.0
+            },
+            {
+              "data": "08/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Comissões",
+              "fav": "PROF. LUCAS",
+              "desc": "COMISSÃO AVALIAÇÕES - REF. DEZEMBRO (progressivo)",
+              "pgto": "PIX",
+              "status": "A PAGAR",
+              "valor": 90.0
+            },
+            {
+              "data": "08/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Comissões",
+              "fav": "PROF. LUIZ",
+              "desc": "COMISSÃO AVALIAÇÕES - REF. DEZEMBRO (progressivo)",
+              "pgto": "PIX",
+              "status": "A PAGAR",
+              "valor": 50.0
+            },
+            {
+              "data": "08/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 1606.65
+            },
+            {
+              "data": "10/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Serviços",
+              "fav": "AXNET",
+              "desc": "INTERNET",
+              "pgto": "PIX",
+              "status": "A PAGAR",
+              "valor": 127.0
+            },
+            {
+              "data": "10/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Serviços",
+              "fav": "CONTABILIDADE JUSSILEIDE",
+              "desc": "FOLHA DE PAGAMENTO / DEPTO PESSOAL (cota Mais Fit)",
+              "pgto": "PIX",
+              "status": "A PAGAR",
+              "valor": 475.0
+            },
+            {
+              "data": "10/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Equipamentos",
+              "fav": "DISK FIT ARTIGOS ESPORTIVOS",
+              "desc": "BICICLETA EMBREEX 367 MX PRETA PARC 07/10",
+              "pgto": "BOLETO",
+              "status": "A PAGAR",
+              "valor": 1099.0
+            },
+            {
+              "data": "10/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Ações com Alunos",
+              "fav": "SUPERM. CRISTAL",
+              "desc": "NOTINHA 29/12 07:11 (planilha 346931662) — itens não discriminados",
+              "pgto": "CREDIARIO",
+              "status": "A PAGAR",
+              "valor": 15.0
+            },
+            {
+              "data": "11/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 2940.53
+            },
+            {
+              "data": "11/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 3591.0
+            },
+            {
+              "data": "11/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 350.71
+            },
+            {
+              "data": "11/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 2.92
+            },
+            {
+              "data": "13/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Avaliações",
+              "fav": "ALUNOS",
+              "desc": "Avaliações Físicas - Alunos (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 48.71
+            },
+            {
+              "data": "13/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 1791.07
+            },
+            {
+              "data": "13/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Avaliações",
+              "fav": "ALUNOS",
+              "desc": "Avaliações Físicas - Alunos (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 48.71
+            },
+            {
+              "data": "13/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 12.86
+            },
+            {
+              "data": "14/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 1245.61
+            },
+            {
+              "data": "14/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Avaliações",
+              "fav": "ALUNOS",
+              "desc": "Avaliações Físicas - Alunos (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 48.71
+            },
+            {
+              "data": "15/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Serviços",
+              "fav": "CONTABILIDADE SYMON",
+              "desc": "APURAÇÃO E EMISSÃO DE GUIAS",
+              "pgto": "PIX",
+              "status": "A PAGAR",
+              "valor": 750.0
+            },
+            {
+              "data": "15/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Consórcio e Financiamento",
+              "fav": "KW FITNESS (KW SANTA CATARINA)",
+              "desc": "Equipamento Kikos — parcela jan (LOCAÇÃO mensal)",
+              "pgto": "BOLETO",
+              "status": "A PAGAR",
+              "valor": 786.25
+            },
+            {
+              "data": "15/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 3532.45
+            },
+            {
+              "data": "15/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Avaliações",
+              "fav": "ALUNOS",
+              "desc": "Avaliações Físicas - Alunos (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 97.42
+            },
+            {
+              "data": "15/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 16.55
+            },
+            {
+              "data": "17/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Conveniência",
+              "fav": "EV COMERCIO DE PRODUTOS ALIMENTICIOS (ALFENAS-MG)",
+              "desc": "PRODUTOS LOJINHA — NF 26286 parc. 1/2",
+              "pgto": "BOLETO",
+              "status": "A PAGAR",
+              "valor": 1227.04
+            },
+            {
+              "data": "18/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Serviços",
+              "fav": "GUILHERME CORREA",
+              "desc": "PRESTAÇÃO DE SERV. MARKETING E ADM (parc. 2/2)",
+              "pgto": "PIX",
+              "status": "A PAGAR",
+              "valor": 750.0
+            },
+            {
+              "data": "18/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 613.16
+            },
+            {
+              "data": "18/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Avaliações",
+              "fav": "ALUNOS",
+              "desc": "Avaliações Físicas - Alunos (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 48.71
+            },
+            {
+              "data": "18/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 28.64
+            },
+            {
+              "data": "18/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 1090.13
+            },
+            {
+              "data": "20/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Serviços",
+              "fav": "NEXT FIT",
+              "desc": "SISTEMA / CATRACA",
+              "pgto": "PIX",
+              "status": "A PAGAR",
+              "valor": 279.0
+            },
+            {
+              "data": "20/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 895.68
+            },
+            {
+              "data": "20/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Avaliações",
+              "fav": "ALUNOS",
+              "desc": "Avaliações Físicas - Alunos (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 48.71
+            },
+            {
+              "data": "21/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 2111.97
+            },
+            {
+              "data": "22/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 1206.74
+            },
+            {
+              "data": "25/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Serviços",
+              "fav": "ALBA",
+              "desc": "APLICATIVO ACADEMIA",
+              "pgto": "PIX",
+              "status": "A PAGAR",
+              "valor": 172.0
+            },
+            {
+              "data": "25/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 146.13
+            },
+            {
+              "data": "25/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 11.2
+            },
+            {
+              "data": "26/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 29.23
+            },
+            {
+              "data": "26/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 11.69
+            },
+            {
+              "data": "27/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 2520.45
+            },
+            {
+              "data": "28/01/2027",
+              "tipo": "DESPESA",
+              "cat": "Serviços",
+              "fav": "RESENDE E FROTA",
+              "desc": "CONTROLE DE PRAGAS",
+              "pgto": "BOLETO",
+              "status": "A PAGAR",
+              "valor": 200.26
+            },
+            {
+              "data": "28/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 2199.26
+            },
+            {
+              "data": "28/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Conveniência",
+              "fav": "ALUNOS",
+              "desc": "Venda de Produtos - Lojinha (crédito)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 5.85
+            },
+            {
+              "data": "29/01/2027",
+              "tipo": "RECEITA",
+              "cat": "Planos",
+              "fav": "ALUNOS",
+              "desc": "Mensalidades - Alunos (crédito - todo D+30)",
+              "pgto": "CRÉDITO",
+              "status": "A RECEBER",
+              "valor": 2228.58
+            }
+          ]
+        }
       }
     };
 
@@ -4037,7 +4868,7 @@
       { dia: 'Cancelado 09/11/2026', desc: 'Sistema Fuji / Aplicativo Alba (Cancelamento solicitado pelo Xeu em 09/11/2026)', pgto: '—', valor: 'R$ 0,00', status: 'CANCELADO' }
     ];
 
-    let currentMonth = '2026-12';
+    let currentMonth = '2027-01';
     let currentTab = 'faturamento';
     let currentStatusFilter = 'Todos';
 
@@ -4641,7 +5472,7 @@
               <h3 class="text-base sm:text-lg title-extrabold text-white">DRE Anual &amp; Consolidado por Mês (A partir de Outubro/2026)</h3>
               <div class="overflow-x-auto">
                 <table class="w-full text-left border-collapse text-xs sm:text-sm">
-                  <thead><tr class="border-b border-[#1f2937] text-gray-400 uppercase text-[11px]"><th class="py-3 px-3">Indicador / Linha DRE</th><th class="py-3 px-3 text-right">Outubro/2026 (Auditado)</th><th class="py-3 px-3 text-right">Novembro/2026 (Fechado)</th><th class="py-3 px-3 text-right">Dezembro/2026 (Parcial até 30/12)</th><th class="py-3 px-3 text-right">Dashboard (jun–dez/2026)</th></tr></thead><tbody class="divide-y divide-[#1f2937]"><tr><td class="py-3 px-3 font-extrabold text-white">(+) Recebido / Caixa Entrado</td><td class="py-3 px-3 text-right font-tabular text-emerald-400 font-bold">R$ 49.874,54</td><td class="py-3 px-3 text-right font-tabular text-emerald-400 font-bold">R$ 62.193,89</td><td class="py-3 px-3 text-right font-tabular text-emerald-400 font-bold">R$ 45.641,07</td><td class="py-3 px-3 text-right font-tabular text-white font-extrabold">R$ 363.753,41</td></tr><tr><td class="py-3 px-3 text-gray-300">(-) Pago / Desembolsos</td><td class="py-3 px-3 text-right font-tabular text-rose-400">-R$ 33.223,46</td><td class="py-3 px-3 text-right font-tabular text-rose-400">-R$ 37.769,91</td><td class="py-3 px-3 text-right font-tabular text-rose-400">-R$ 32.094,79</td><td class="py-3 px-3 text-right font-tabular text-rose-400">-R$ 203.423,58</td></tr><tr class="bg-amber-500/[0.06]"><td class="py-3.5 px-3 title-extrabold text-amber-400">(=) SALDO (RECEBIDO − PAGO)</td><td class="py-3 px-3 text-right font-tabular font-extrabold text-emerald-400">R$ 16.651,08</td><td class="py-3 px-3 text-right font-tabular font-extrabold text-emerald-400">R$ 24.423,98</td><td class="py-3 px-3 text-right font-tabular font-extrabold text-emerald-400">R$ 13.546,28</td><td class="py-3.5 px-3 text-right font-tabular font-extrabold text-amber-400">R$ 160.329,83</td></tr></tbody>
+                  <thead><tr class="border-b border-[#1f2937] text-gray-400 uppercase text-[11px]"><th class="py-3 px-3">Indicador / Linha DRE</th><th class="py-3 px-3 text-right">Outubro/2026 (Auditado)</th><th class="py-3 px-3 text-right">Novembro/2026 (Fechado)</th><th class="py-3 px-3 text-right">Dezembro/2026 (Fechado)</th><th class="py-3 px-3 text-right">Janeiro/2027 (Parcial até 31/12)</th><th class="py-3 px-3 text-right">Dashboard (jun–dez/2026)</th></tr></thead><tbody class="divide-y divide-[#1f2937]"><tr><td class="py-3 px-3 font-extrabold text-white">(+) Recebido / Caixa Entrado</td><td class="py-3 px-3 text-right font-tabular text-emerald-400 font-bold">R$ 49.874,54</td><td class="py-3 px-3 text-right font-tabular text-emerald-400 font-bold">R$ 62.193,89</td><td class="py-3 px-3 text-right font-tabular text-emerald-400 font-bold">R$ 45.641,07</td><td class="py-3 px-3 text-right font-tabular text-emerald-400 font-bold">R$ 0,00</td><td class="py-3 px-3 text-right font-tabular text-white font-extrabold">R$ 363.753,41</td></tr><tr><td class="py-3 px-3 text-gray-300">(-) Pago / Desembolsos</td><td class="py-3 px-3 text-right font-tabular text-rose-400">-R$ 33.223,46</td><td class="py-3 px-3 text-right font-tabular text-rose-400">-R$ 37.769,91</td><td class="py-3 px-3 text-right font-tabular text-rose-400">-R$ 32.094,79</td><td class="py-3 px-3 text-right font-tabular text-rose-400">-R$ 0,00</td><td class="py-3 px-3 text-right font-tabular text-rose-400">-R$ 203.423,58</td></tr><tr class="bg-amber-500/[0.06]"><td class="py-3.5 px-3 title-extrabold text-amber-400">(=) SALDO (RECEBIDO − PAGO)</td><td class="py-3 px-3 text-right font-tabular font-extrabold text-emerald-400">R$ 16.651,08</td><td class="py-3 px-3 text-right font-tabular font-extrabold text-emerald-400">R$ 24.423,98</td><td class="py-3 px-3 text-right font-tabular font-extrabold text-emerald-400">R$ 13.546,28</td><td class="py-3 px-3 text-right font-tabular font-extrabold text-emerald-400">R$ 0,00</td><td class="py-3.5 px-3 text-right font-tabular font-extrabold text-amber-400">R$ 160.329,83</td></tr></tbody>
                 </table>
               </div>
             </div>
@@ -4653,23 +5484,23 @@
           activeCharts.push(new Chart(ctxCons, {
             type: 'bar',
             data: {
-              labels: ["Outubro/2026 (Auditado)", "Novembro/2026 (Fechado)", "Dezembro/2026 (Parcial até 30/12)"],
+              labels: ["Outubro/2026 (Auditado)", "Novembro/2026 (Fechado)", "Dezembro/2026 (Fechado)", "Janeiro/2027 (Parcial até 31/12)"],
               datasets: [
                 {
                   label: 'Recebido',
-                  data: [49874.54, 62193.89, 45641.07],
+                  data: [49874.54, 62193.89, 45641.07, 0.0],
                   backgroundColor: '#10b981',
                   borderRadius: 6
                 },
                 {
                   label: 'Pago',
-                  data: [33223.46, 37769.91, 32094.79],
+                  data: [33223.46, 37769.91, 32094.79, 0.0],
                   backgroundColor: '#ef4444',
                   borderRadius: 6
                 },
                 {
                   label: 'Saldo',
-                  data: [16651.08, 24423.98, 13546.28],
+                  data: [16651.08, 24423.98, 13546.28, 0.0],
                   backgroundColor: '#f59e0b',
                   borderRadius: 6
                 }
